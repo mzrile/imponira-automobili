@@ -27,7 +27,7 @@
   "cijena": 61990,
   "datumCijene": "15.11.2026.",
   "prodano": false,
-  "redovnaCijena": null
+  "redovnaCijena": 59990
  },
  {
   "id": 2,
@@ -77,7 +77,7 @@
   "cijena": 29990,
   "datumCijene": "02.10.2026.",
   "prodano": false,
-  "redovnaCijena": null
+  "redovnaCijena": 29290
  },
  {
   "id": 43,
@@ -87,23 +87,13 @@
   "cijena": 26290,
   "datumCijene": "02.10.2026.",
   "prodano": false,
-  "redovnaCijena": 25790
- },
- {
-  "id": 41,
-  "slug": "skoda-octavia-combi-rs-2-0tdi-dsg-2021",
-  "marka": "Škoda",
-  "naziv": "Škoda Octavia Combi RS 2.0TDI DSG",
-  "cijena": 26490,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
   "redovnaCijena": 25490
  },
  {
   "id": 49,
   "slug": "skoda-octavia-combi-rs-plus-2-0td-dsg",
   "marka": "Škoda",
-  "naziv": "Škoda Octavia Combi RS Plus 2.0TD DSG",
+  "naziv": "Škoda Octavia Combi RS Plus 2.0TDI DSG",
   "cijena": 25390,
   "datumCijene": "20.11.2026.",
   "prodano": false,
@@ -117,7 +107,7 @@
   "cijena": 25990,
   "datumCijene": "02.10.2026.",
   "prodano": false,
-  "redovnaCijena": 25390
+  "redovnaCijena": 24990
  },
  {
   "id": 46,
@@ -127,7 +117,7 @@
   "cijena": 23990,
   "datumCijene": "08.10.2026.",
   "prodano": false,
-  "redovnaCijena": null
+  "redovnaCijena": 23490
  },
  {
   "id": 36,
@@ -137,7 +127,7 @@
   "cijena": 20990,
   "datumCijene": "10.09.2026.",
   "prodano": false,
-  "redovnaCijena": 20490
+  "redovnaCijena": 19790
  },
  {
   "id": 45,
@@ -166,6 +156,26 @@
   "naziv": "VW Golf 8 GTI DSG",
   "cijena": 24990,
   "datumCijene": "26.11.2026.",
+  "prodano": false,
+  "redovnaCijena": null
+ },
+ {
+  "id": 52,
+  "slug": "peugeot-3008-1-5-bluehdi-eat8-gt-line",
+  "marka": "Peugeot",
+  "naziv": "Peugeot 3008 1.5 BlueHDi EAT8 GT Line Panorama",
+  "cijena": 22990,
+  "datumCijene": "30.11.2026.",
+  "prodano": false,
+  "redovnaCijena": null
+ },
+ {
+  "id": 51,
+  "slug": "peugeot-2008-1-2-gt-line-automatik",
+  "marka": "Peugeot",
+  "naziv": "Peugeot 2008 1.2 GT Line Automatik",
+  "cijena": 19990,
+  "datumCijene": "30.11.2026.",
   "prodano": false,
   "redovnaCijena": null
  }

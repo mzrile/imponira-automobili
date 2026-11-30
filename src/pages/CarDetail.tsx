@@ -742,35 +742,8 @@ import octaviaRsPlus_26 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/26.
 import octaviaRsPlus_27 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/27.jpg";
 import octaviaRsPlus_28 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/28.jpg";
 import octaviaRsPlus_29 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/29.jpg";
-import octaviaRs136_1 from "@/assets/cars/skoda-octavia-combi-rs-136k/1.jpg";
-import octaviaRs136_2 from "@/assets/cars/skoda-octavia-combi-rs-136k/2.jpg";
-import octaviaRs136_3 from "@/assets/cars/skoda-octavia-combi-rs-136k/3.jpg";
-import octaviaRs136_4 from "@/assets/cars/skoda-octavia-combi-rs-136k/4.jpg";
-import octaviaRs136_5 from "@/assets/cars/skoda-octavia-combi-rs-136k/5.jpg";
-import octaviaRs136_6 from "@/assets/cars/skoda-octavia-combi-rs-136k/6.jpg";
-import octaviaRs136_7 from "@/assets/cars/skoda-octavia-combi-rs-136k/7.jpg";
-import octaviaRs136_8 from "@/assets/cars/skoda-octavia-combi-rs-136k/8.jpg";
-import octaviaRs136_9 from "@/assets/cars/skoda-octavia-combi-rs-136k/9.jpg";
-import octaviaRs136_10 from "@/assets/cars/skoda-octavia-combi-rs-136k/10.jpg";
-import octaviaRs136_11 from "@/assets/cars/skoda-octavia-combi-rs-136k/11.jpg";
-import octaviaRs136_12 from "@/assets/cars/skoda-octavia-combi-rs-136k/12.jpg";
-import octaviaRs136_13 from "@/assets/cars/skoda-octavia-combi-rs-136k/13.jpg";
-import octaviaRs136_14 from "@/assets/cars/skoda-octavia-combi-rs-136k/14.jpg";
-import octaviaRs136_15 from "@/assets/cars/skoda-octavia-combi-rs-136k/15.jpg";
-import octaviaRs136_16 from "@/assets/cars/skoda-octavia-combi-rs-136k/16.jpg";
-import octaviaRs136_17 from "@/assets/cars/skoda-octavia-combi-rs-136k/17.jpg";
-import octaviaRs136_18 from "@/assets/cars/skoda-octavia-combi-rs-136k/18.jpg";
-import octaviaRs136_19 from "@/assets/cars/skoda-octavia-combi-rs-136k/19.jpg";
-import octaviaRs136_20 from "@/assets/cars/skoda-octavia-combi-rs-136k/20.jpg";
-import octaviaRs136_21 from "@/assets/cars/skoda-octavia-combi-rs-136k/21.jpg";
-import octaviaRs136_22 from "@/assets/cars/skoda-octavia-combi-rs-136k/22.jpg";
-import octaviaRs136_23 from "@/assets/cars/skoda-octavia-combi-rs-136k/23.jpg";
-import octaviaRs136_24 from "@/assets/cars/skoda-octavia-combi-rs-136k/24.jpg";
-import octaviaRs136_25 from "@/assets/cars/skoda-octavia-combi-rs-136k/25.jpg";
-import octaviaRs136_26 from "@/assets/cars/skoda-octavia-combi-rs-136k/26.jpg";
-import octaviaRs136_27 from "@/assets/cars/skoda-octavia-combi-rs-136k/27.jpg";
-import octaviaRs136_28 from "@/assets/cars/skoda-octavia-combi-rs-136k/28.jpg";
-import octaviaRs136_29 from "@/assets/cars/skoda-octavia-combi-rs-136k/29.jpg";
+import peugeot3008_1 from "@/assets/cars/peugeot-3008-gt-line-2023/1.jpg";
+import peugeot2008_1 from "@/assets/cars/peugeot-2008-gt-line-2024/1.jpg";
 
 const carDetails: Record<string, {
   brand: string;
@@ -853,7 +826,7 @@ POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
     driveType: "Stražnji",
     status: "Rabljeno",
     bodyType: "Limuzina",
-    price: 61990,
+    price: 59990,
     priceDate: "15.11.2026.",
     images: [bmw520d_1, bmw520d_2, bmw520d_3, bmw520d_4, bmw520d_5, bmw520d_6, bmw520d_7, bmw520d_8, bmw520d_9, bmw520d_10, bmw520d_11, bmw520d_12, bmw520d_13, bmw520d_14, bmw520d_15, bmw520d_16, bmw520d_17, bmw520d_18, bmw520d_19, bmw520d_20, bmw520d_21, bmw520d_22, bmw520d_23, bmw520d_24, bmw520d_25, bmw520d_26, bmw520d_27, bmw520d_28, bmw520d_29, bmw520d_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -937,31 +910,9 @@ GARANCIJA NA VOZILO VRIJEDI DO 05/2027.
 Dodatna oprema:
 Sanremo green individual boja, M sportski paket, M sportske kočnice, M aerodinamični paket, BMW carbon core, M sportska sjedala, Grijanje sjedala, Grijanje svih naslona za ruku, Grijanje volana, El. podesiv volan, F1 pedale na volanu, Sjedala na struju sa memorijom, Individual Merino Ivory white koža, Armatura od kože sa prošivenim koncem, Obloge vrata od kože, BMW individual felge 20'', Swarovski paket, Laser svjetla, Automatska svjetla, Zakretanje zadnjih kotača, 360 kamera, Veliki ekran, Park pilot, Reversing assistant, Iconic glow (svjetleći grill), Soft-Close sistem zatvaranja vrata, Keyless go, Display ključ, Harman Kardon ozvučenje, Ambijentalno osvjetljenje, Head-up display, Modovi vožnje, Sportski display, Lane assist, Autopilot, Adaptivni tempomat, Aktivna zaštita pješaka, Connected package professional, El. otvaranje/zatvaranje prtljažnika, Parking ventilacija kabine, 2 ključa`,
   },
-  "skoda-octavia-combi-rs-2-0tdi-dsg-2021": {
-    brand: "Škoda",
-    model: "Octavia Combi RS 2.0TDI DSG",
-    year: 2021,
-    mileage: 136200,
-    fuelType: "Dizel",
-    transmission: "Automatski DSG",
-    power: "147 kW",
-    engine: "Dizel",
-    registration: "-",
-    driveType: "Prednji",
-    status: "Rabljeno",
-    bodyType: "Karavan",
-    price: 25490,
-    images: [octaviaRs136_1, octaviaRs136_2, octaviaRs136_3, octaviaRs136_4, octaviaRs136_5, octaviaRs136_6, octaviaRs136_7, octaviaRs136_8, octaviaRs136_9, octaviaRs136_10, octaviaRs136_11, octaviaRs136_12, octaviaRs136_13, octaviaRs136_14, octaviaRs136_15, octaviaRs136_16, octaviaRs136_17, octaviaRs136_18, octaviaRs136_19, octaviaRs136_20, octaviaRs136_21, octaviaRs136_22, octaviaRs136_23, octaviaRs136_24, octaviaRs136_25, octaviaRs136_26, octaviaRs136_27, octaviaRs136_28, octaviaRs136_29],
-    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
-
-Redovno održavan u ovlaštenom servisu, posjeduje el. servisnu knjigu, dva seta kotača (ljeto/zima), bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
-
-Dodatna oprema:
-Quartz grey metalik boja, Felge 19", Black paket, Tonirana stakla, RS felge, Crvene kočione čeljusti, Crystal LED svjetla, LED putujući žmigavci, Animacija svjetla, Active sound, LED Matrix svjetla, Head up display, Velika navigacija, Virtualni kokpit, Prednji i stražnji parking senzori, Stražnja parking kamera, Park asist, Front assist, Auto hold, Automatska duga svjetla, Sustav za ograničenje brzine, Adaptive tempomat, Autopilot, Modovi vožnje, Upozorenje na pospanost, Upozorenje na mrtvi kut, Pomoć pri održavanju trake, Pomoć pri kočenju u nuždi, Asistent za duga svjetla, Armatura od alcantare, Crno nebo, Carbon, Kožna RS sjedala, Memorija sjedala, El. podešavanje sjedala, Grijanje sjedala (prednja/zadnja), Grijanje volana, Centralno zaključavanje bez ključa, Keyless go, Električna vrata prtljažnika, Otvaranje prtljažnika nogom, El. sklapanje retrovizora, DAB, Ambijentalna rasvjeta, LED logo projektor u vratima, Zavjese na prozorima, Sustav za kontrolu tlaka u gumama, Servotronic, Rezervni kotač, 2 ključa`,
-  },
   "skoda-octavia-combi-rs-plus-2-0td-dsg": {
     brand: "Škoda",
-    model: "Octavia Combi RS Plus 2.0TD DSG",
+    model: "Octavia Combi RS Plus 2.0TDI DSG",
     year: 2022,
     mileage: 138000,
     fuelType: "Dizel",
@@ -1018,7 +969,7 @@ POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "Karavan",
-    price: 20490,
+    price: 19790,
     images: [octaviaFirst132_1, octaviaFirst132_2, octaviaFirst132_3, octaviaFirst132_4, octaviaFirst132_5, octaviaFirst132_6, octaviaFirst132_7, octaviaFirst132_8, octaviaFirst132_9, octaviaFirst132_10, octaviaFirst132_11, octaviaFirst132_12, octaviaFirst132_13, octaviaFirst132_14, octaviaFirst132_15, octaviaFirst132_16, octaviaFirst132_17, octaviaFirst132_18, octaviaFirst132_19, octaviaFirst132_20, octaviaFirst132_21, octaviaFirst132_22, octaviaFirst132_23, octaviaFirst132_24, octaviaFirst132_25, octaviaFirst132_26, octaviaFirst132_27],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
 
@@ -1066,7 +1017,7 @@ POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "Hatchback",
-    price: 29990,
+    price: 29290,
     priceDate: "02.10.2026.",
     images: [golf8Style_1, golf8Style_2, golf8Style_3, golf8Style_4, golf8Style_5, golf8Style_6, golf8Style_7, golf8Style_8, golf8Style_9, golf8Style_10, golf8Style_11, golf8Style_12, golf8Style_13, golf8Style_14, golf8Style_15, golf8Style_16, golf8Style_17, golf8Style_18, golf8Style_19, golf8Style_20, golf8Style_21, golf8Style_22, golf8Style_23, golf8Style_27, golf8Style_28, golf8Style_29, golf8Style_30, golf8Style_31, golf8Style_32, golf8Style_33],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1089,7 +1040,7 @@ Style paket opreme, R-line felge 18', Ergo activ sjedala, Memorija sjedala, Masa
     driveType: "4x4",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 25790,
+    price: 25490,
     priceDate: "02.10.2026.",
     images: [troc4m_1, troc4m_2, troc4m_3, troc4m_4, troc4m_5, troc4m_6, troc4m_7, troc4m_8, troc4m_9, troc4m_10, troc4m_11, troc4m_12, troc4m_13, troc4m_15, troc4m_16, troc4m_17, troc4m_18, troc4m_19, troc4m_20, troc4m_21, troc4m_22, troc4m_23, troc4m_24, troc4m_25, troc4m_26, troc4m_27, troc4m_28, troc4m_29, troc4m_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1114,7 +1065,7 @@ R-LINE paket opreme, Sportska R-line sjedala, Metalik boja, IQ light, LED straž
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 25390,
+    price: 24990,
     priceDate: "02.10.2026.",
     images: [trocRl_1, trocRl_2, trocRl_3, trocRl_4, trocRl_5, trocRl_6, trocRl_7, trocRl_8, trocRl_9, trocRl_10, trocRl_11, trocRl_12, trocRl_13, trocRl_14, trocRl_15, trocRl_16, trocRl_17, trocRl_18, trocRl_19, trocRl_20, trocRl_21, trocRl_22, trocRl_23, trocRl_24, trocRl_25, trocRl_26, trocRl_27, trocRl_28, trocRl_29],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1185,7 +1136,7 @@ S-line, S-line sjedala, LED svjetla, Virtualni kokpit, Automatska klima, Digital
     driveType: "xDrive",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 23990,
+    price: 23490,
     priceDate: "08.10.2026.",
     images: [bmwX5_30d_1, bmwX5_30d_2, bmwX5_30d_3, bmwX5_30d_4, bmwX5_30d_5, bmwX5_30d_6, bmwX5_30d_7, bmwX5_30d_8, bmwX5_30d_9, bmwX5_30d_10, bmwX5_30d_11, bmwX5_30d_12, bmwX5_30d_13, bmwX5_30d_14, bmwX5_30d_15, bmwX5_30d_16, bmwX5_30d_17, bmwX5_30d_18, bmwX5_30d_19, bmwX5_30d_20, bmwX5_30d_21, bmwX5_30d_22],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1194,7 +1145,53 @@ Vozilo je redovno održavano, nove ljetne gume Pirelli P ZERO, bez apsolutno ika
 
 Dodatna oprema:
 Xenon svjetla, LED svjetla, Memorija sjedala, Sjedala na struju, Ambient light, Tempomat, Modovi vožnje, El. vrata prtljažnika, Grijanje sjedala, El. sklapanje retrovizora, El. podešavanje volana, Auto hold, Navigacija, Parking senzori, Lane Departure Warning, HiFi ozvučenje, 2 ključa`,
+  },  "peugeot-3008-1-5-bluehdi-eat8-gt-line": {
+    brand: "Peugeot",
+    model: "3008 1.5 BlueHDi EAT8 GT Line Panorama",
+    year: 2023,
+    mileage: 39000,
+    fuelType: "Dizel",
+    transmission: "Automatski",
+    power: "96 kW",
+    engine: "Dizel",
+    registration: "-",
+    driveType: "Prednji",
+    status: "Rabljeno",
+    bodyType: "SUV",
+    price: 22990,
+    priceDate: "30.11.2026.",
+    images: [peugeot3008_1],
+    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
+
+PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Nexen gume, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, prvi servis napravljen na 20.789 (2025), zadnji servis napravljen na 38.787 (2026), bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
+
+Dodatna oprema:
+Metalik crna boja, GT paket, El. Panoramski krov, GT felge 18’, Crno nebo, Full LED tehnology, LED stražnja svjetla, Animacija svjetla, Virtualni kokpit, Kožna sportska sjedala, Prošiveni konac, Elementi od alcantare, Grijanje sjedala, Ambient light, Modovi vožnje, 3D Navigacija, 360 kamera, Parking senzori, Mrtvi kut, El. vrata prtljažnika, Otvaranje prtljažnika na senzor, Tempomat, Lane Assist, Pomoć pri kretanju na uzbrdici, Pomoć pri parkiranju, Čitanje prometnih znakova, Automatska regulacija razmaka (ACC), El. sklopivi retrovizori, Automatska klima, Navigacijski sustav, Keyless-funkcija, Zatamnjena stakla, Armatura od kože, Bluetooth handsfree sustav, Multimedija sa aplikacijama, ISOFIX, 2 ključa`,
   },
+  "peugeot-2008-1-2-gt-line-automatik": {
+    brand: "Peugeot",
+    model: "2008 1.2 GT Line Automatik",
+    year: 2024,
+    mileage: 29850,
+    fuelType: "Benzin",
+    transmission: "Automatski",
+    power: "96 kW",
+    engine: "Benzin",
+    registration: "-",
+    driveType: "Prednji",
+    status: "Rabljeno",
+    bodyType: "SUV",
+    price: 19990,
+    priceDate: "30.11.2026.",
+    images: [peugeot2008_1],
+    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
+
+PEUGEOT 2008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Continental gume DOT24, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, prvi servis napravljen na 15.000km (2025), zadnji servis napravljen na 29.850km (11/2026), bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca.
+
+Dodatna oprema:
+Perla selenium siva boja, GT paket, Black paket, GT felge 18’, Crno nebo, Full LED tehnology, LED stražnja svjetla, Animacija svjetla, Sportski zvuk motora, Virtualni kokpit 3D, Kožna sportska sjedala, Grijanje sjedala, El. podesiva sjedala, Masaža vozačevog sjedala, Ambient light, Modovi vožnje, 3D Navigacija, 360 kamera, Parking senzori, Mrtvi kut, Tempomat, Lane Assist, Pomoć pri kretanju na uzbrdici, Pomoć pri parkiranju, Čitanje prometnih znakova, Automatska regulacija razmaka (ACC), El. sklopivi retrovizori, Automatska klima, Navigacijski sustav, Keyless-funkcija, Zatamnjena stakla, Armatura od kože, Prošiveni konac zelene boje, Bluetooth handsfree sustav, Multimedija sa aplikacijama i igricama, ISOFIX, 2 ključa`,
+  },
+
 };
 
 
