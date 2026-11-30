@@ -743,7 +743,65 @@ import octaviaRsPlus_27 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/27.
 import octaviaRsPlus_28 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/28.jpg";
 import octaviaRsPlus_29 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/29.jpg";
 import peugeot3008_1 from "@/assets/cars/peugeot-3008-gt-line-2023/1.jpg";
+import peugeot3008_2 from "@/assets/cars/peugeot-3008-gt-line-2023/2.jpg";
+import peugeot3008_3 from "@/assets/cars/peugeot-3008-gt-line-2023/3.jpg";
+import peugeot3008_4 from "@/assets/cars/peugeot-3008-gt-line-2023/4.jpg";
+import peugeot3008_5 from "@/assets/cars/peugeot-3008-gt-line-2023/5.jpg";
+import peugeot3008_6 from "@/assets/cars/peugeot-3008-gt-line-2023/6.jpg";
+import peugeot3008_7 from "@/assets/cars/peugeot-3008-gt-line-2023/7.jpg";
+import peugeot3008_8 from "@/assets/cars/peugeot-3008-gt-line-2023/8.jpg";
+import peugeot3008_9 from "@/assets/cars/peugeot-3008-gt-line-2023/9.jpg";
+import peugeot3008_10 from "@/assets/cars/peugeot-3008-gt-line-2023/10.jpg";
+import peugeot3008_11 from "@/assets/cars/peugeot-3008-gt-line-2023/11.jpg";
+import peugeot3008_12 from "@/assets/cars/peugeot-3008-gt-line-2023/12.jpg";
+import peugeot3008_13 from "@/assets/cars/peugeot-3008-gt-line-2023/13.jpg";
+import peugeot3008_14 from "@/assets/cars/peugeot-3008-gt-line-2023/14.jpg";
+import peugeot3008_15 from "@/assets/cars/peugeot-3008-gt-line-2023/15.jpg";
+import peugeot3008_16 from "@/assets/cars/peugeot-3008-gt-line-2023/16.jpg";
+import peugeot3008_17 from "@/assets/cars/peugeot-3008-gt-line-2023/17.jpg";
+import peugeot3008_18 from "@/assets/cars/peugeot-3008-gt-line-2023/18.jpg";
+import peugeot3008_19 from "@/assets/cars/peugeot-3008-gt-line-2023/19.jpg";
+import peugeot3008_21 from "@/assets/cars/peugeot-3008-gt-line-2023/21.jpg";
+import peugeot3008_22 from "@/assets/cars/peugeot-3008-gt-line-2023/22.jpg";
+import peugeot3008_23 from "@/assets/cars/peugeot-3008-gt-line-2023/23.jpg";
+import peugeot3008_24 from "@/assets/cars/peugeot-3008-gt-line-2023/24.jpg";
+import peugeot3008_25 from "@/assets/cars/peugeot-3008-gt-line-2023/25.jpg";
+import peugeot3008_26 from "@/assets/cars/peugeot-3008-gt-line-2023/26.jpg";
+import peugeot3008_27 from "@/assets/cars/peugeot-3008-gt-line-2023/27.jpg";
+import peugeot3008_28 from "@/assets/cars/peugeot-3008-gt-line-2023/28.jpg";
+import peugeot3008_29 from "@/assets/cars/peugeot-3008-gt-line-2023/29.jpg";
+import peugeot3008_30 from "@/assets/cars/peugeot-3008-gt-line-2023/30.jpg";
+import peugeot3008_31 from "@/assets/cars/peugeot-3008-gt-line-2023/31.jpg";
 import peugeot2008_1 from "@/assets/cars/peugeot-2008-gt-line-2024/1.jpg";
+import peugeot2008_2 from "@/assets/cars/peugeot-2008-gt-line-2024/2.jpg";
+import peugeot2008_3 from "@/assets/cars/peugeot-2008-gt-line-2024/3.jpg";
+import peugeot2008_4 from "@/assets/cars/peugeot-2008-gt-line-2024/4.jpg";
+import peugeot2008_5 from "@/assets/cars/peugeot-2008-gt-line-2024/5.jpg";
+import peugeot2008_6 from "@/assets/cars/peugeot-2008-gt-line-2024/6.jpg";
+import peugeot2008_7 from "@/assets/cars/peugeot-2008-gt-line-2024/7.jpg";
+import peugeot2008_8 from "@/assets/cars/peugeot-2008-gt-line-2024/8.jpg";
+import peugeot2008_9 from "@/assets/cars/peugeot-2008-gt-line-2024/9.jpg";
+import peugeot2008_10 from "@/assets/cars/peugeot-2008-gt-line-2024/10.jpg";
+import peugeot2008_11 from "@/assets/cars/peugeot-2008-gt-line-2024/11.jpg";
+import peugeot2008_12 from "@/assets/cars/peugeot-2008-gt-line-2024/12.jpg";
+import peugeot2008_13 from "@/assets/cars/peugeot-2008-gt-line-2024/13.jpg";
+import peugeot2008_14 from "@/assets/cars/peugeot-2008-gt-line-2024/14.jpg";
+import peugeot2008_15 from "@/assets/cars/peugeot-2008-gt-line-2024/15.jpg";
+import peugeot2008_16 from "@/assets/cars/peugeot-2008-gt-line-2024/16.jpg";
+import peugeot2008_17 from "@/assets/cars/peugeot-2008-gt-line-2024/17.jpg";
+import peugeot2008_18 from "@/assets/cars/peugeot-2008-gt-line-2024/18.jpg";
+import peugeot2008_19 from "@/assets/cars/peugeot-2008-gt-line-2024/19.jpg";
+import peugeot2008_20 from "@/assets/cars/peugeot-2008-gt-line-2024/20.jpg";
+import peugeot2008_21 from "@/assets/cars/peugeot-2008-gt-line-2024/21.jpg";
+import peugeot2008_22 from "@/assets/cars/peugeot-2008-gt-line-2024/22.jpg";
+import peugeot2008_23 from "@/assets/cars/peugeot-2008-gt-line-2024/23.jpg";
+import peugeot2008_24 from "@/assets/cars/peugeot-2008-gt-line-2024/24.jpg";
+import peugeot2008_25 from "@/assets/cars/peugeot-2008-gt-line-2024/25.jpg";
+import peugeot2008_26 from "@/assets/cars/peugeot-2008-gt-line-2024/26.jpg";
+import peugeot2008_27 from "@/assets/cars/peugeot-2008-gt-line-2024/27.jpg";
+import peugeot2008_28 from "@/assets/cars/peugeot-2008-gt-line-2024/28.jpg";
+import peugeot2008_29 from "@/assets/cars/peugeot-2008-gt-line-2024/29.jpg";
+import peugeot2008_30 from "@/assets/cars/peugeot-2008-gt-line-2024/30.jpg";
 
 const carDetails: Record<string, {
   brand: string;
@@ -1160,7 +1218,7 @@ Xenon svjetla, LED svjetla, Memorija sjedala, Sjedala na struju, Ambient light, 
     bodyType: "SUV",
     price: 22990,
     priceDate: "30.11.2026.",
-    images: [peugeot3008_1],
+    images: [peugeot3008_1, peugeot3008_2, peugeot3008_3, peugeot3008_4, peugeot3008_5, peugeot3008_6, peugeot3008_7, peugeot3008_8, peugeot3008_9, peugeot3008_10, peugeot3008_11, peugeot3008_12, peugeot3008_13, peugeot3008_14, peugeot3008_15, peugeot3008_16, peugeot3008_17, peugeot3008_18, peugeot3008_19, peugeot3008_21, peugeot3008_22, peugeot3008_23, peugeot3008_24, peugeot3008_25, peugeot3008_26, peugeot3008_27, peugeot3008_28, peugeot3008_29, peugeot3008_30, peugeot3008_31],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
 
 PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Nexen gume, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, prvi servis napravljen na 20.789 (2025), zadnji servis napravljen na 38.787 (2026), bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
@@ -1183,7 +1241,7 @@ Metalik crna boja, GT paket, El. Panoramski krov, GT felge 18’, Crno nebo, Ful
     bodyType: "SUV",
     price: 19990,
     priceDate: "30.11.2026.",
-    images: [peugeot2008_1],
+    images: [peugeot2008_1, peugeot2008_2, peugeot2008_3, peugeot2008_4, peugeot2008_5, peugeot2008_6, peugeot2008_7, peugeot2008_8, peugeot2008_9, peugeot2008_10, peugeot2008_11, peugeot2008_12, peugeot2008_13, peugeot2008_14, peugeot2008_15, peugeot2008_16, peugeot2008_17, peugeot2008_18, peugeot2008_19, peugeot2008_20, peugeot2008_21, peugeot2008_22, peugeot2008_23, peugeot2008_24, peugeot2008_25, peugeot2008_26, peugeot2008_27, peugeot2008_28, peugeot2008_29, peugeot2008_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
 
 PEUGEOT 2008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Continental gume DOT24, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, prvi servis napravljen na 15.000km (2025), zadnji servis napravljen na 29.850km (11/2026), bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca.
