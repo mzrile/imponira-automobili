@@ -10,3 +10,7 @@
 - [x] Spremiti prve fotografije Black Paket i Perla bijela.
 - [x] Dodati oba vozila u ponudu, detalje i podatke cjenika s cijenom 22.990 €.
 - [x] Provjeriti cijene, poredak, galerije i testove; naslovnica i arhiva cjenika ostaju nepromijenjene.
+# Galerije i objava 06.12.2026.
+- [x] Povezati po 30 fotografija za Black Paket i Perla bijela.
+- [x] Provjeriti galerije i objaviti jedan novi cjenik 062 sa 17 vozila.
+- [ ] Objaviti stranicu i provjeriti javnu verziju.

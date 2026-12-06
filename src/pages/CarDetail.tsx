@@ -691,7 +691,65 @@ import peugeot3008_29 from "@/assets/cars/peugeot-3008-gt-line-2023/29.jpg";
 import peugeot3008_30 from "@/assets/cars/peugeot-3008-gt-line-2023/30.jpg";
 import peugeot3008_31 from "@/assets/cars/peugeot-3008-gt-line-2023/31.jpg";
 import peugeot3008Black_1 from "@/assets/cars/peugeot-3008-gt-line-black-2024/1.jpg";
+import peugeot3008Black_2 from "@/assets/cars/peugeot-3008-gt-line-black-2024/2.jpg";
+import peugeot3008Black_3 from "@/assets/cars/peugeot-3008-gt-line-black-2024/3.jpg";
+import peugeot3008Black_4 from "@/assets/cars/peugeot-3008-gt-line-black-2024/4.jpg";
+import peugeot3008Black_5 from "@/assets/cars/peugeot-3008-gt-line-black-2024/5.jpg";
+import peugeot3008Black_6 from "@/assets/cars/peugeot-3008-gt-line-black-2024/6.jpg";
+import peugeot3008Black_7 from "@/assets/cars/peugeot-3008-gt-line-black-2024/7.jpg";
+import peugeot3008Black_8 from "@/assets/cars/peugeot-3008-gt-line-black-2024/8.jpg";
+import peugeot3008Black_9 from "@/assets/cars/peugeot-3008-gt-line-black-2024/9.jpg";
+import peugeot3008Black_10 from "@/assets/cars/peugeot-3008-gt-line-black-2024/10.jpg";
+import peugeot3008Black_11 from "@/assets/cars/peugeot-3008-gt-line-black-2024/11.jpg";
+import peugeot3008Black_12 from "@/assets/cars/peugeot-3008-gt-line-black-2024/12.jpg";
+import peugeot3008Black_13 from "@/assets/cars/peugeot-3008-gt-line-black-2024/13.jpg";
+import peugeot3008Black_14 from "@/assets/cars/peugeot-3008-gt-line-black-2024/14.jpg";
+import peugeot3008Black_15 from "@/assets/cars/peugeot-3008-gt-line-black-2024/15.jpg";
+import peugeot3008Black_16 from "@/assets/cars/peugeot-3008-gt-line-black-2024/16.jpg";
+import peugeot3008Black_17 from "@/assets/cars/peugeot-3008-gt-line-black-2024/17.jpg";
+import peugeot3008Black_18 from "@/assets/cars/peugeot-3008-gt-line-black-2024/18.jpg";
+import peugeot3008Black_19 from "@/assets/cars/peugeot-3008-gt-line-black-2024/19.jpg";
+import peugeot3008Black_20 from "@/assets/cars/peugeot-3008-gt-line-black-2024/20.jpg";
+import peugeot3008Black_21 from "@/assets/cars/peugeot-3008-gt-line-black-2024/21.jpg";
+import peugeot3008Black_22 from "@/assets/cars/peugeot-3008-gt-line-black-2024/22.jpg";
+import peugeot3008Black_23 from "@/assets/cars/peugeot-3008-gt-line-black-2024/23.jpg";
+import peugeot3008Black_24 from "@/assets/cars/peugeot-3008-gt-line-black-2024/24.jpg";
+import peugeot3008Black_25 from "@/assets/cars/peugeot-3008-gt-line-black-2024/25.jpg";
+import peugeot3008Black_26 from "@/assets/cars/peugeot-3008-gt-line-black-2024/26.jpg";
+import peugeot3008Black_27 from "@/assets/cars/peugeot-3008-gt-line-black-2024/27.jpg";
+import peugeot3008Black_28 from "@/assets/cars/peugeot-3008-gt-line-black-2024/28.jpg";
+import peugeot3008Black_29 from "@/assets/cars/peugeot-3008-gt-line-black-2024/29.jpg";
+import peugeot3008Black_30 from "@/assets/cars/peugeot-3008-gt-line-black-2024/30.jpg";
 import peugeot3008Perla_1 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/1.jpg";
+import peugeot3008Perla_2 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/2.jpg";
+import peugeot3008Perla_3 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/3.jpg";
+import peugeot3008Perla_4 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/4.jpg";
+import peugeot3008Perla_5 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/5.jpg";
+import peugeot3008Perla_6 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/6.jpg";
+import peugeot3008Perla_7 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/7.jpg";
+import peugeot3008Perla_8 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/8.jpg";
+import peugeot3008Perla_9 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/9.jpg";
+import peugeot3008Perla_10 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/10.jpg";
+import peugeot3008Perla_11 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/11.jpg";
+import peugeot3008Perla_12 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/12.jpg";
+import peugeot3008Perla_13 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/13.jpg";
+import peugeot3008Perla_14 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/14.jpg";
+import peugeot3008Perla_15 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/15.jpg";
+import peugeot3008Perla_16 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/16.jpg";
+import peugeot3008Perla_17 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/17.jpg";
+import peugeot3008Perla_18 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/18.jpg";
+import peugeot3008Perla_19 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/19.jpg";
+import peugeot3008Perla_20 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/20.jpg";
+import peugeot3008Perla_21 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/21.jpg";
+import peugeot3008Perla_22 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/22.jpg";
+import peugeot3008Perla_23 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/23.jpg";
+import peugeot3008Perla_24 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/24.jpg";
+import peugeot3008Perla_25 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/25.jpg";
+import peugeot3008Perla_26 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/26.jpg";
+import peugeot3008Perla_27 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/27.jpg";
+import peugeot3008Perla_28 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/28.jpg";
+import peugeot3008Perla_29 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/29.jpg";
+import peugeot3008Perla_30 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/30.jpg";
 import peugeot2008_1 from "@/assets/cars/peugeot-2008-gt-line-2024/1.jpg";
 import peugeot2008_2 from "@/assets/cars/peugeot-2008-gt-line-2024/2.jpg";
 import peugeot2008_3 from "@/assets/cars/peugeot-2008-gt-line-2024/3.jpg";
@@ -1091,7 +1149,7 @@ Metalik crna boja, GT paket, El. Panoramski krov, GT felge 18’, Crno nebo, Ful
     bodyType: "SUV",
     price: 22990,
     priceDate: "06.12.2026.",
-    images: [peugeot3008Black_1],
+    images: [peugeot3008Black_1, peugeot3008Black_2, peugeot3008Black_3, peugeot3008Black_4, peugeot3008Black_5, peugeot3008Black_6, peugeot3008Black_7, peugeot3008Black_8, peugeot3008Black_9, peugeot3008Black_10, peugeot3008Black_11, peugeot3008Black_12, peugeot3008Black_13, peugeot3008Black_14, peugeot3008Black_15, peugeot3008Black_16, peugeot3008Black_17, peugeot3008Black_18, peugeot3008Black_19, peugeot3008Black_20, peugeot3008Black_21, peugeot3008Black_22, peugeot3008Black_23, peugeot3008Black_24, peugeot3008Black_25, peugeot3008Black_26, peugeot3008Black_27, peugeot3008Black_28, peugeot3008Black_29, peugeot3008Black_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
 
 PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Falken gume, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
@@ -1119,7 +1177,7 @@ Metalik perla boja, GT paket, Black paket, GT felge 19’, Crno nebo, Full LED t
     bodyType: "SUV",
     price: 22990,
     priceDate: "06.12.2026.",
-    images: [peugeot3008Perla_1],
+    images: [peugeot3008Perla_1, peugeot3008Perla_2, peugeot3008Perla_3, peugeot3008Perla_4, peugeot3008Perla_5, peugeot3008Perla_6, peugeot3008Perla_7, peugeot3008Perla_8, peugeot3008Perla_9, peugeot3008Perla_10, peugeot3008Perla_11, peugeot3008Perla_12, peugeot3008Perla_13, peugeot3008Perla_14, peugeot3008Perla_15, peugeot3008Perla_16, peugeot3008Perla_17, peugeot3008Perla_18, peugeot3008Perla_19, peugeot3008Perla_20, peugeot3008Perla_21, peugeot3008Perla_22, peugeot3008Perla_23, peugeot3008Perla_24, peugeot3008Perla_25, peugeot3008Perla_26, peugeot3008Perla_27, peugeot3008Perla_28, peugeot3008Perla_29, peugeot3008Perla_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
 
 PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Falken gume, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
