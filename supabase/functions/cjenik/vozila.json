@@ -140,6 +140,26 @@
     "redovnaCijena": null
   },
   {
+    "id": 53,
+    "slug": "peugeot-3008-1-5-bluehdi-eat8-gt-line-black-paket-2024",
+    "marka": "Peugeot",
+    "naziv": "Peugeot 3008 1.5 BlueHDi EAT8 GT Line Black Paket",
+    "cijena": 22990,
+    "datumCijene": "06.12.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
+    "id": 54,
+    "slug": "peugeot-3008-1-5-bluehdi-eat8-gt-line-perla-bijela-2023",
+    "marka": "Peugeot",
+    "naziv": "Peugeot 3008 1.5 BlueHDi EAT8 GT Line Perla bijela",
+    "cijena": 22990,
+    "datumCijene": "06.12.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
     "id": 51,
     "slug": "peugeot-2008-1-2-gt-line-automatik",
     "marka": "Peugeot",

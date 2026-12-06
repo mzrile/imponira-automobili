@@ -24,6 +24,8 @@ import trocRl_1 from "@/assets/cars/vw-t-roc-rline-114k/1.jpg";
 import bmwX5_30d_1 from "@/assets/cars/bmw-x5-30d-xdrive-2016/1.jpg";
 import audiA5_40_1 from "@/assets/cars/audi-a5-sportback-40tdi-sline/1.jpg";
 import peugeot3008_1 from "@/assets/cars/peugeot-3008-gt-line-2023/1.jpg";
+import peugeot3008Black_1 from "@/assets/cars/peugeot-3008-gt-line-black-2024/1.jpg";
+import peugeot3008Perla_1 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/1.jpg";
 import peugeot2008_1 from "@/assets/cars/peugeot-2008-gt-line-2024/1.jpg";
 import audiS3_1 from "@/assets/cars/audi-s3-sportback-2021/1.jpg";
 
@@ -48,6 +50,8 @@ const allCars = [
   { id: 44, slug: "vw-t-roc-2-0tdi-dsg-r-line", image: trocRl_1, brand: "VW", model: "T-Roc 2.0 TDI DSG R-Line", year: 2022, mileage: 114000, fuelType: "Dizel", price: 24290, priceDate: "02.10.2026.", brandLogo: volkswagenLogo },
   { id: 46, slug: "bmw-x5-30d-xdrive-2016", image: bmwX5_30d_1, brand: "BMW", model: "X5 30d xDrive", year: 2016, mileage: 202000, fuelType: "Dizel", price: 23490, priceDate: "08.10.2026.", brandLogo: bmwLogo },
   { id: 52, slug: "peugeot-3008-1-5-bluehdi-eat8-gt-line", image: peugeot3008_1, brand: "Peugeot", model: "3008 1.5 BlueHDi EAT8 GT Line Panorama", year: 2023, mileage: 39000, fuelType: "Dizel", price: 22990, priceDate: "30.11.2026.", brandLogo: peugeotLogo },
+  { id: 53, slug: "peugeot-3008-1-5-bluehdi-eat8-gt-line-black-paket-2024", image: peugeot3008Black_1, brand: "Peugeot", model: "3008 1.5 BlueHDi EAT8 GT Line Black Paket", year: 2024, mileage: 39350, fuelType: "Dizel", price: 22990, priceDate: "06.12.2026.", brandLogo: peugeotLogo },
+  { id: 54, slug: "peugeot-3008-1-5-bluehdi-eat8-gt-line-perla-bijela-2023", image: peugeot3008Perla_1, brand: "Peugeot", model: "3008 1.5 BlueHDi EAT8 GT Line Perla bijela", year: 2023, mileage: 32100, fuelType: "Dizel", price: 22990, priceDate: "06.12.2026.", brandLogo: peugeotLogo },
   { id: 51, slug: "peugeot-2008-1-2-gt-line-automatik", image: peugeot2008_1, brand: "Peugeot", model: "2008 1.2 GT Line Automatik", year: 2024, mileage: 29850, fuelType: "Benzin", price: 19990, priceDate: "30.11.2026.", brandLogo: peugeotLogo },
   { id: 36, slug: "skoda-octavia-combi-first-edition-2020", image: octaviaFirst132_1, brand: "Škoda", model: "Octavia Combi 2.0TDI First Edition", year: 2020, mileage: 132200, fuelType: "Dizel", price: 19490, brandLogo: skodaLogo },
   { id: 45, slug: "audi-a5-sportback-40tdi-s-line", image: audiA5_40_1, brand: "Audi", model: "A5 Sportback 40TDI S-Line", year: 2019, mileage: 232000, fuelType: "Dizel", price: 19290, priceDate: "02.10.2026.", brandLogo: audiLogo },

@@ -10,6 +10,8 @@ for (const [id, selling, anchor, date] of [
   [3, 42900, 44500, "10.09.2026."],
   [47, 59990, 61990, "15.11.2026."],
   [48, 34490, 35490, "15.11.2026."],
+  [53, 22990, 22990, "06.12.2026."],
+  [54, 22990, 22990, "06.12.2026."],
 ] as const) {
   Deno.test(`Vehicle ${id}: regular price and unchanged dated anchor`, () => {
     const vehicle = vozila.find((v) => v.id === id);

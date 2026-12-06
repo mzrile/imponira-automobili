@@ -690,6 +690,8 @@ import peugeot3008_28 from "@/assets/cars/peugeot-3008-gt-line-2023/28.jpg";
 import peugeot3008_29 from "@/assets/cars/peugeot-3008-gt-line-2023/29.jpg";
 import peugeot3008_30 from "@/assets/cars/peugeot-3008-gt-line-2023/30.jpg";
 import peugeot3008_31 from "@/assets/cars/peugeot-3008-gt-line-2023/31.jpg";
+import peugeot3008Black_1 from "@/assets/cars/peugeot-3008-gt-line-black-2024/1.jpg";
+import peugeot3008Perla_1 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/1.jpg";
 import peugeot2008_1 from "@/assets/cars/peugeot-2008-gt-line-2024/1.jpg";
 import peugeot2008_2 from "@/assets/cars/peugeot-2008-gt-line-2024/2.jpg";
 import peugeot2008_3 from "@/assets/cars/peugeot-2008-gt-line-2024/3.jpg";
@@ -1073,6 +1075,63 @@ PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Nexen gume, održavan
 
 Dodatna oprema:
 Metalik crna boja, GT paket, El. Panoramski krov, GT felge 18’, Crno nebo, Full LED tehnology, LED stražnja svjetla, Animacija svjetla, Virtualni kokpit, Kožna sportska sjedala, Prošiveni konac, Elementi od alcantare, Grijanje sjedala, Ambient light, Modovi vožnje, 3D Navigacija, 360 kamera, Parking senzori, Mrtvi kut, El. vrata prtljažnika, Otvaranje prtljažnika na senzor, Tempomat, Lane Assist, Pomoć pri kretanju na uzbrdici, Pomoć pri parkiranju, Čitanje prometnih znakova, Automatska regulacija razmaka (ACC), El. sklopivi retrovizori, Automatska klima, Navigacijski sustav, Keyless-funkcija, Zatamnjena stakla, Armatura od kože, Bluetooth handsfree sustav, Multimedija sa aplikacijama, ISOFIX, 2 ključa`,
+  },
+  "peugeot-3008-1-5-bluehdi-eat8-gt-line-black-paket-2024": {
+    brand: "Peugeot",
+    model: "3008 1.5 BlueHDi EAT8 GT Line Black Paket",
+    year: 2024,
+    mileage: 39350,
+    fuelType: "Dizel",
+    transmission: "Automatski EAT8",
+    power: "96 kW",
+    engine: "Dizel",
+    registration: "-",
+    driveType: "Prednji",
+    status: "Rabljeno",
+    bodyType: "SUV",
+    price: 22990,
+    priceDate: "06.12.2026.",
+    images: [peugeot3008Black_1],
+    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
+
+PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Falken gume, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
+
+Servisna povijest:
+16.740km (01/2025)
+36.084km (12/2025)
+39.350km (12/2026)
+
+Dodatna oprema:
+Metalik perla boja, GT paket, Black paket, GT felge 19’, Crno nebo, Full LED tehnology, LED stražnja svjetla, Animacija svjetla, Virtualni kokpit, Kožna sportska sjedala, Prošiveni konac, Elementi od alcantare, Grijanje sjedala, Ambient light, Modovi vožnje, 3D Navigacija, 360 kamera, Parking senzori, Mrtvi kut, El. vrata prtljažnika, Otvaranje prtljažnika na senzor, Tempomat, Lane Assist, Pomoć pri kretanju na uzbrdici, Pomoć pri parkiranju, Čitanje prometnih znakova, Automatska regulacija razmaka (ACC), El. sklopivi retrovizori, Automatska klima, Navigacijski sustav, Keyless-funkcija, Zatamnjena stakla, Armatura od kože, Bluetooth handsfree sustav, Multimedija sa aplikacijama, ISOFIX, 2 ključa`,
+  },
+  "peugeot-3008-1-5-bluehdi-eat8-gt-line-perla-bijela-2023": {
+    brand: "Peugeot",
+    model: "3008 1.5 BlueHDi EAT8 GT Line Perla bijela",
+    year: 2023,
+    mileage: 32100,
+    fuelType: "Dizel",
+    transmission: "Automatski EAT8",
+    power: "96 kW",
+    engine: "Dizel",
+    registration: "-",
+    driveType: "Prednji",
+    status: "Rabljeno",
+    bodyType: "SUV",
+    price: 22990,
+    priceDate: "06.12.2026.",
+    images: [peugeot3008Perla_1],
+    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
+
+PEUGEOT 3008 GT : Prvi vlasnik, na vozilu su cjelogodisnje Falken gume, održavan u ovlaštenom servisu, posjeduje servisnu knjigu, bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
+
+Servisna povijest:
+13.250km (01/2024)
+22.578km (12/2024)
+31.008km (10/2025)
+32.300km (12/2026)
+
+Dodatna oprema:
+Metalik perla bijela boja, GT paket, GT felge 18’, Crno nebo, Full LED tehnology, LED stražnja svjetla, Animacija svjetla, Virtualni kokpit, Kožna sportska sjedala, Prošiveni konac, Elementi od alcantare, Grijanje sjedala, Ambient light, Modovi vožnje, 3D Navigacija, 360 kamera, Parking senzori, Mrtvi kut, El. vrata prtljažnika, Otvaranje prtljažnika na senzor, Tempomat, Lane Assist, Pomoć pri kretanju na uzbrdici, Pomoć pri parkiranju, Čitanje prometnih znakova, Automatska regulacija razmaka (ACC), El. sklopivi retrovizori, Automatska klima, Navigacijski sustav, Keyless-funkcija, Zatamnjena stakla, Armatura od kože, Bluetooth handsfree sustav, Multimedija sa aplikacijama, ISOFIX, 2 ključa`,
   },
   "peugeot-2008-1-2-gt-line-automatik": {
     brand: "Peugeot",
