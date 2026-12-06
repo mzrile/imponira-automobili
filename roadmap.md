@@ -13,4 +13,4 @@
 # Galerije i objava 06.12.2026.
 - [x] Povezati po 30 fotografija za Black Paket i Perla bijela.
 - [x] Provjeriti galerije i objaviti jedan novi cjenik 062 sa 17 vozila.
-- [ ] Objaviti stranicu i provjeriti javnu verziju.
+- [x] Objaviti stranicu i provjeriti javnu verziju obiju galerija.
