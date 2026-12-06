@@ -1,182 +1,152 @@
 [
- {
-  "id": 17,
-  "slug": "mercedes-e300e-amg",
-  "marka": "Mercedes",
-  "naziv": "Mercedes E300e AMG",
-  "cijena": 72900,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": 69900
- },
- {
-  "id": 30,
-  "slug": "bmw-840i-xdrive-individual",
-  "marka": "BMW",
-  "naziv": "BMW 840i xDrive Individual M-Sport",
-  "cijena": 65990,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 47,
-  "slug": "bmw-520d-m-sport-pro-2024",
-  "marka": "BMW",
-  "naziv": "BMW 520d M-Sport Pro",
-  "cijena": 61990,
-  "datumCijene": "15.11.2026.",
-  "prodano": false,
-  "redovnaCijena": 59990
- },
- {
-  "id": 2,
-  "slug": "bmw-m440i-xdrive",
-  "marka": "BMW",
-  "naziv": "BMW M440i xDrive",
-  "cijena": 49990,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 3,
-  "slug": "vw-tiguan-r-line",
-  "marka": "VW",
-  "naziv": "VW Tiguan 2.0 TDI DSG R-Line",
-  "cijena": 44500,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": 42900
- },
- {
-  "id": 19,
-  "slug": "mercedes-glb-220d-4matic",
-  "marka": "Mercedes",
-  "naziv": "Mercedes GLB 220d 4Matic",
-  "cijena": 37900,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": 36900
- },
- {
-  "id": 48,
-  "slug": "audi-s3-sportback-2-0-tfsi-quattro",
-  "marka": "Audi",
-  "naziv": "Audi S3 Sportback 2.0 TFSI quattro",
-  "cijena": 35490,
-  "datumCijene": "15.11.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 42,
-  "slug": "vw-golf-8-2-0tdi-dsg-style",
-  "marka": "VW",
-  "naziv": "VW Golf 8 2.0 TDI DSG Style Redizajn",
-  "cijena": 29990,
-  "datumCijene": "02.10.2026.",
-  "prodano": false,
-  "redovnaCijena": 29290
- },
- {
-  "id": 43,
-  "slug": "vw-t-roc-2-0tdi-4motion-dsg-r-line",
-  "marka": "VW",
-  "naziv": "VW T-Roc 2.0 TDI 4Motion DSG R-Line",
-  "cijena": 26290,
-  "datumCijene": "02.10.2026.",
-  "prodano": false,
-  "redovnaCijena": 25490
- },
- {
-  "id": 49,
-  "slug": "skoda-octavia-combi-rs-plus-2-0td-dsg",
-  "marka": "Škoda",
-  "naziv": "Škoda Octavia Combi RS Plus 2.0TDI DSG",
-  "cijena": 25390,
-  "datumCijene": "20.11.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 44,
-  "slug": "vw-t-roc-2-0tdi-dsg-r-line",
-  "marka": "VW",
-  "naziv": "VW T-Roc 2.0 TDI DSG R-Line",
-  "cijena": 25990,
-  "datumCijene": "02.10.2026.",
-  "prodano": false,
-  "redovnaCijena": 24990
- },
- {
-  "id": 46,
-  "slug": "bmw-x5-30d-xdrive-2016",
-  "marka": "BMW",
-  "naziv": "BMW X5 30d xDrive",
-  "cijena": 23990,
-  "datumCijene": "08.10.2026.",
-  "prodano": false,
-  "redovnaCijena": 23490
- },
- {
-  "id": 36,
-  "slug": "skoda-octavia-combi-first-edition-2020",
-  "marka": "Škoda",
-  "naziv": "Škoda Octavia Combi 2.0TDI First Edition",
-  "cijena": 20990,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": 19790
- },
- {
-  "id": 45,
-  "slug": "audi-a5-sportback-40tdi-s-line",
-  "marka": "Audi",
-  "naziv": "Audi A5 Sportback 40TDI S-Line",
-  "cijena": 19290,
-  "datumCijene": "02.10.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 38,
-  "slug": "renault-clio-edition-one-tce",
-  "marka": "Renault",
-  "naziv": "Renault Clio Edition One TCe Automatik",
-  "cijena": 14290,
-  "datumCijene": "10.09.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 50,
-  "slug": "vw-golf-8-gti-dsg-2020",
-  "marka": "VW",
-  "naziv": "VW Golf 8 GTI DSG",
-  "cijena": 24990,
-  "datumCijene": "26.11.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 52,
-  "slug": "peugeot-3008-1-5-bluehdi-eat8-gt-line",
-  "marka": "Peugeot",
-  "naziv": "Peugeot 3008 1.5 BlueHDi EAT8 GT Line Panorama",
-  "cijena": 22990,
-  "datumCijene": "30.11.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- },
- {
-  "id": 51,
-  "slug": "peugeot-2008-1-2-gt-line-automatik",
-  "marka": "Peugeot",
-  "naziv": "Peugeot 2008 1.2 GT Line Automatik",
-  "cijena": 19990,
-  "datumCijene": "30.11.2026.",
-  "prodano": false,
-  "redovnaCijena": null
- }
+  {
+    "id": 17,
+    "slug": "mercedes-e300e-amg",
+    "marka": "Mercedes",
+    "naziv": "Mercedes E300e AMG",
+    "cijena": 72900,
+    "datumCijene": "10.09.2026.",
+    "prodano": false,
+    "redovnaCijena": 69900
+  },
+  {
+    "id": 30,
+    "slug": "bmw-840i-xdrive-individual",
+    "marka": "BMW",
+    "naziv": "BMW 840i xDrive Individual M-Sport",
+    "cijena": 65990,
+    "datumCijene": "10.09.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
+    "id": 47,
+    "slug": "bmw-520d-m-sport-pro-2024",
+    "marka": "BMW",
+    "naziv": "BMW 520d M-Sport Pro",
+    "cijena": 61990,
+    "datumCijene": "15.11.2026.",
+    "prodano": false,
+    "redovnaCijena": 59990
+  },
+  {
+    "id": 2,
+    "slug": "bmw-m440i-xdrive",
+    "marka": "BMW",
+    "naziv": "BMW M440i xDrive",
+    "cijena": 49990,
+    "datumCijene": "10.09.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
+    "id": 3,
+    "slug": "vw-tiguan-r-line",
+    "marka": "VW",
+    "naziv": "VW Tiguan 2.0 TDI DSG R-Line",
+    "cijena": 44500,
+    "datumCijene": "10.09.2026.",
+    "prodano": false,
+    "redovnaCijena": 42900
+  },
+  {
+    "id": 48,
+    "slug": "audi-s3-sportback-2-0-tfsi-quattro",
+    "marka": "Audi",
+    "naziv": "Audi S3 Sportback 2.0 TFSI quattro",
+    "cijena": 35490,
+    "datumCijene": "15.11.2026.",
+    "prodano": false,
+    "redovnaCijena": 34490
+  },
+  {
+    "id": 42,
+    "slug": "vw-golf-8-2-0tdi-dsg-style",
+    "marka": "VW",
+    "naziv": "VW Golf 8 2.0 TDI DSG Style Redizajn",
+    "cijena": 29990,
+    "datumCijene": "02.10.2026.",
+    "prodano": false,
+    "redovnaCijena": 29290
+  },
+  {
+    "id": 43,
+    "slug": "vw-t-roc-2-0tdi-4motion-dsg-r-line",
+    "marka": "VW",
+    "naziv": "VW T-Roc 2.0 TDI 4Motion DSG R-Line",
+    "cijena": 26290,
+    "datumCijene": "02.10.2026.",
+    "prodano": false,
+    "redovnaCijena": 25290
+  },
+  {
+    "id": 44,
+    "slug": "vw-t-roc-2-0tdi-dsg-r-line",
+    "marka": "VW",
+    "naziv": "VW T-Roc 2.0 TDI DSG R-Line",
+    "cijena": 25990,
+    "datumCijene": "02.10.2026.",
+    "prodano": false,
+    "redovnaCijena": 24290
+  },
+  {
+    "id": 46,
+    "slug": "bmw-x5-30d-xdrive-2016",
+    "marka": "BMW",
+    "naziv": "BMW X5 30d xDrive",
+    "cijena": 23990,
+    "datumCijene": "08.10.2026.",
+    "prodano": false,
+    "redovnaCijena": 23490
+  },
+  {
+    "id": 36,
+    "slug": "skoda-octavia-combi-first-edition-2020",
+    "marka": "Škoda",
+    "naziv": "Škoda Octavia Combi 2.0TDI First Edition",
+    "cijena": 20990,
+    "datumCijene": "10.09.2026.",
+    "prodano": false,
+    "redovnaCijena": 19490
+  },
+  {
+    "id": 45,
+    "slug": "audi-a5-sportback-40tdi-s-line",
+    "marka": "Audi",
+    "naziv": "Audi A5 Sportback 40TDI S-Line",
+    "cijena": 19290,
+    "datumCijene": "02.10.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
+    "id": 38,
+    "slug": "renault-clio-edition-one-tce",
+    "marka": "Renault",
+    "naziv": "Renault Clio Edition One TCe Automatik",
+    "cijena": 14290,
+    "datumCijene": "10.09.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
+    "id": 52,
+    "slug": "peugeot-3008-1-5-bluehdi-eat8-gt-line",
+    "marka": "Peugeot",
+    "naziv": "Peugeot 3008 1.5 BlueHDi EAT8 GT Line Panorama",
+    "cijena": 22990,
+    "datumCijene": "30.11.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  },
+  {
+    "id": 51,
+    "slug": "peugeot-2008-1-2-gt-line-automatik",
+    "marka": "Peugeot",
+    "naziv": "Peugeot 2008 1.2 GT Line Automatik",
+    "cijena": 19990,
+    "datumCijene": "30.11.2026.",
+    "prodano": false,
+    "redovnaCijena": null
+  }
 ]

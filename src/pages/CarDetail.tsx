@@ -445,30 +445,6 @@ const tiguanJoinImages = [tiguanJoin_1, tiguanJoin_2, tiguanJoin_3, tiguanJoin_4
 const bmw320dImages = [bmw320d_1, bmw320d_2, bmw320d_3, bmw320d_4, bmw320d_5, bmw320d_6, bmw320d_7, bmw320d_8, bmw320d_9, bmw320d_10, bmw320d_11, bmw320d_12, bmw320d_13, bmw320d_14, bmw320d_15, bmw320d_16, bmw320d_17, bmw320d_18, bmw320d_19, bmw320d_20, bmw320d_21, bmw320d_22, bmw320d_23, bmw320d_24, bmw320d_25, bmw320d_26, bmw320d_27, bmw320d_28];
 
 // New cars - single images
-import glb220d_1 from "@/assets/cars/mercedes-glb-220d/1.jpg";
-import glb220d_2 from "@/assets/cars/mercedes-glb-220d/2.jpg";
-import glb220d_3 from "@/assets/cars/mercedes-glb-220d/3.jpg";
-import glb220d_4 from "@/assets/cars/mercedes-glb-220d/4.jpg";
-import glb220d_5 from "@/assets/cars/mercedes-glb-220d/5.jpg";
-import glb220d_6 from "@/assets/cars/mercedes-glb-220d/6.jpg";
-import glb220d_7 from "@/assets/cars/mercedes-glb-220d/7.jpg";
-import glb220d_8 from "@/assets/cars/mercedes-glb-220d/8.jpg";
-import glb220d_9 from "@/assets/cars/mercedes-glb-220d/9.jpg";
-import glb220d_10 from "@/assets/cars/mercedes-glb-220d/10.jpg";
-import glb220d_11 from "@/assets/cars/mercedes-glb-220d/11.jpg";
-import glb220d_12 from "@/assets/cars/mercedes-glb-220d/12.jpg";
-import glb220d_13 from "@/assets/cars/mercedes-glb-220d/13.jpg";
-import glb220d_14 from "@/assets/cars/mercedes-glb-220d/14.jpg";
-import glb220d_15 from "@/assets/cars/mercedes-glb-220d/15.jpg";
-import glb220d_16 from "@/assets/cars/mercedes-glb-220d/16.jpg";
-import glb220d_17 from "@/assets/cars/mercedes-glb-220d/17.jpg";
-import glb220d_18 from "@/assets/cars/mercedes-glb-220d/18.jpg";
-import glb220d_19 from "@/assets/cars/mercedes-glb-220d/19.jpg";
-import glb220d_20 from "@/assets/cars/mercedes-glb-220d/20.jpg";
-import glb220d_21 from "@/assets/cars/mercedes-glb-220d/21.jpg";
-import glb220d_22 from "@/assets/cars/mercedes-glb-220d/22.jpg";
-import glb220d_23 from "@/assets/cars/mercedes-glb-220d/23.jpg";
-import glb220d_24 from "@/assets/cars/mercedes-glb-220d/24.jpg";
 
 
 import bmw840i_1 from "@/assets/cars/bmw-840i-xdrive-individual/1.jpg";
@@ -684,64 +660,6 @@ import octaviaFirst132_27 from "@/assets/cars/skoda-octavia-first-edition-132k/2
 // BMW X5 xDrive30d 2019 images
 
 // Škoda Octavia Combi RS 136k images
-import golfGti_1 from "@/assets/cars/vw-golf-8-gti-2020/1.jpg";
-import golfGti_2 from "@/assets/cars/vw-golf-8-gti-2020/2.jpg";
-import golfGti_3 from "@/assets/cars/vw-golf-8-gti-2020/3.jpg";
-import golfGti_4 from "@/assets/cars/vw-golf-8-gti-2020/4.jpg";
-import golfGti_5 from "@/assets/cars/vw-golf-8-gti-2020/5.jpg";
-import golfGti_6 from "@/assets/cars/vw-golf-8-gti-2020/6.jpg";
-import golfGti_7 from "@/assets/cars/vw-golf-8-gti-2020/7.jpg";
-import golfGti_8 from "@/assets/cars/vw-golf-8-gti-2020/8.jpg";
-import golfGti_9 from "@/assets/cars/vw-golf-8-gti-2020/9.jpg";
-import golfGti_10 from "@/assets/cars/vw-golf-8-gti-2020/10.jpg";
-import golfGti_11 from "@/assets/cars/vw-golf-8-gti-2020/11.jpg";
-import golfGti_12 from "@/assets/cars/vw-golf-8-gti-2020/12.jpg";
-import golfGti_13 from "@/assets/cars/vw-golf-8-gti-2020/13.jpg";
-import golfGti_14 from "@/assets/cars/vw-golf-8-gti-2020/14.jpg";
-import golfGti_15 from "@/assets/cars/vw-golf-8-gti-2020/15.jpg";
-import golfGti_16 from "@/assets/cars/vw-golf-8-gti-2020/16.jpg";
-import golfGti_17 from "@/assets/cars/vw-golf-8-gti-2020/17.jpg";
-import golfGti_18 from "@/assets/cars/vw-golf-8-gti-2020/18.jpg";
-import golfGti_19 from "@/assets/cars/vw-golf-8-gti-2020/19.jpg";
-import golfGti_20 from "@/assets/cars/vw-golf-8-gti-2020/20.jpg";
-import golfGti_21 from "@/assets/cars/vw-golf-8-gti-2020/21.jpg";
-import golfGti_22 from "@/assets/cars/vw-golf-8-gti-2020/22.jpg";
-import golfGti_23 from "@/assets/cars/vw-golf-8-gti-2020/23.jpg";
-import golfGti_24 from "@/assets/cars/vw-golf-8-gti-2020/24.jpg";
-import golfGti_25 from "@/assets/cars/vw-golf-8-gti-2020/25.jpg";
-import golfGti_26 from "@/assets/cars/vw-golf-8-gti-2020/26.jpg";
-import golfGti_27 from "@/assets/cars/vw-golf-8-gti-2020/27.jpg";
-import golfGti_28 from "@/assets/cars/vw-golf-8-gti-2020/28.jpg";
-import golfGti_29 from "@/assets/cars/vw-golf-8-gti-2020/29.jpg";
-import octaviaRsPlus_1 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/1.jpg";
-import octaviaRsPlus_2 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/2.jpg";
-import octaviaRsPlus_3 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/3.jpg";
-import octaviaRsPlus_4 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/4.jpg";
-import octaviaRsPlus_5 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/5.jpg";
-import octaviaRsPlus_6 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/6.jpg";
-import octaviaRsPlus_7 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/7.jpg";
-import octaviaRsPlus_8 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/8.jpg";
-import octaviaRsPlus_9 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/9.jpg";
-import octaviaRsPlus_10 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/10.jpg";
-import octaviaRsPlus_11 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/11.jpg";
-import octaviaRsPlus_12 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/12.jpg";
-import octaviaRsPlus_13 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/13.jpg";
-import octaviaRsPlus_14 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/14.jpg";
-import octaviaRsPlus_15 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/15.jpg";
-import octaviaRsPlus_16 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/16.jpg";
-import octaviaRsPlus_17 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/17.jpg";
-import octaviaRsPlus_18 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/18.jpg";
-import octaviaRsPlus_19 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/19.jpg";
-import octaviaRsPlus_20 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/20.jpg";
-import octaviaRsPlus_21 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/21.jpg";
-import octaviaRsPlus_22 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/22.jpg";
-import octaviaRsPlus_23 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/23.jpg";
-import octaviaRsPlus_24 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/24.jpg";
-import octaviaRsPlus_25 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/25.jpg";
-import octaviaRsPlus_26 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/26.jpg";
-import octaviaRsPlus_27 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/27.jpg";
-import octaviaRsPlus_28 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/28.jpg";
-import octaviaRsPlus_29 from "@/assets/cars/skoda-octavia-combi-rs-plus-2022/29.jpg";
 import peugeot3008_1 from "@/assets/cars/peugeot-3008-gt-line-2023/1.jpg";
 import peugeot3008_2 from "@/assets/cars/peugeot-3008-gt-line-2023/2.jpg";
 import peugeot3008_3 from "@/assets/cars/peugeot-3008-gt-line-2023/3.jpg";
@@ -918,30 +836,6 @@ AMG paket, Zračni ovjes, Digital light, Adaptivna prednja svjetla, Svjetleća m
 
 POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
   },
-  "mercedes-glb-220d-4matic": {
-    brand: "Mercedes",
-    model: "GLB 220d 4Matic",
-    year: 2022,
-    mileage: 85800,
-    fuelType: "Dizel",
-    transmission: "Automatski",
-    power: "140 kW",
-    engine: "Dizel",
-    registration: "-",
-    driveType: "4Matic",
-    status: "Rabljeno",
-    bodyType: "SUV",
-    price: 36900,
-    images: [glb220d_1, glb220d_2, glb220d_3, glb220d_4, glb220d_5, glb220d_6, glb220d_7, glb220d_8, glb220d_9, glb220d_10, glb220d_11, glb220d_12, glb220d_13, glb220d_14, glb220d_15, glb220d_16, glb220d_17, glb220d_18, glb220d_19, glb220d_20, glb220d_21, glb220d_22, glb220d_23, glb220d_24],
-    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
-
-MERCEDES-BENZ GLB 220d:
-
-Prvi vlasnik, svi servisi rađeni po intervalu u ovlaštenom servisu, posjeduje el. servisnu knjigu, bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca ...
-
-Dodatna oprema:
-AMG paket, AMG felge 19', Night paket, LED high performance svjetla, Sportski zvuk motora, Ukrasni elementi karbonske strukture, Armatura od kože, Prošiveni crveni konac, Multifunkcijski sportski volan, Volan presvučen nappa kožom, F1 komande na volanu, AMG podne prostirke, El. Sklopivi retrovizori, Crna stropna obloga, Sportska sjedala alcantara/koža, Grijanje sjedala, Stražnja parking kamera, MBUX navigacija premium, Advanced plus paket, Ambient light, Adaptivni tempomat, Modovi vožnje, Zaštita pješaka, Aktivna pomoć u zadržavanju trake, Aktivna pomoć pri kočenju, Detekcija prometnih znakova, Krovni nosači u crnoj boji, Kontrola tlaka u gumama, 2 ključa`,
-  },
   "bmw-840i-xdrive-individual": {
     brand: "BMW",
     model: "840i xDrive Individual M-Sport",
@@ -968,52 +862,6 @@ GARANCIJA NA VOZILO VRIJEDI DO 05/2027.
 Dodatna oprema:
 Sanremo green individual boja, M sportski paket, M sportske kočnice, M aerodinamični paket, BMW carbon core, M sportska sjedala, Grijanje sjedala, Grijanje svih naslona za ruku, Grijanje volana, El. podesiv volan, F1 pedale na volanu, Sjedala na struju sa memorijom, Individual Merino Ivory white koža, Armatura od kože sa prošivenim koncem, Obloge vrata od kože, BMW individual felge 20'', Swarovski paket, Laser svjetla, Automatska svjetla, Zakretanje zadnjih kotača, 360 kamera, Veliki ekran, Park pilot, Reversing assistant, Iconic glow (svjetleći grill), Soft-Close sistem zatvaranja vrata, Keyless go, Display ključ, Harman Kardon ozvučenje, Ambijentalno osvjetljenje, Head-up display, Modovi vožnje, Sportski display, Lane assist, Autopilot, Adaptivni tempomat, Aktivna zaštita pješaka, Connected package professional, El. otvaranje/zatvaranje prtljažnika, Parking ventilacija kabine, 2 ključa`,
   },
-  "skoda-octavia-combi-rs-plus-2-0td-dsg": {
-    brand: "Škoda",
-    model: "Octavia Combi RS Plus 2.0TDI DSG",
-    year: 2022,
-    mileage: 138000,
-    fuelType: "Dizel",
-    transmission: "Automatski DSG",
-    power: "147 kW",
-    engine: "Dizel",
-    registration: "-",
-    driveType: "Prednji",
-    status: "Rabljeno",
-    bodyType: "Karavan",
-    price: 25390,
-    priceDate: "20.11.2026.",
-    images: [octaviaRsPlus_1, octaviaRsPlus_2, octaviaRsPlus_3, octaviaRsPlus_4, octaviaRsPlus_5, octaviaRsPlus_6, octaviaRsPlus_7, octaviaRsPlus_8, octaviaRsPlus_9, octaviaRsPlus_10, octaviaRsPlus_11, octaviaRsPlus_12, octaviaRsPlus_13, octaviaRsPlus_14, octaviaRsPlus_15, octaviaRsPlus_16, octaviaRsPlus_17, octaviaRsPlus_18, octaviaRsPlus_19, octaviaRsPlus_20, octaviaRsPlus_21, octaviaRsPlus_22, octaviaRsPlus_23, octaviaRsPlus_24, octaviaRsPlus_25, octaviaRsPlus_26, octaviaRsPlus_27, octaviaRsPlus_28, octaviaRsPlus_29],
-    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
-
-Dodatna oprema:
-Crna metalik boja, Felge 19", Black paket, Tonirana stakla, RS felge, Crvene kočione čeljusti, Crystal LED svjetla, LED putujući žmigavci, Animacija svjetla, Active sound, LED Matrix svjetla, CANTON ozvučenje, Head up display, Velika navigacija, Virtualni kokpit, Prednji i stražnji parking senzori, Stražnja parking kamera, Park asist, Front assist, Auto hold, Automatska duga svjetla, Sustav za ograničenje brzine, Adaptive tempomat, Autopilot, Modovi vožnje, Upozorenje na pospanost, Upozorenje na mrtvi kut, Pomoć pri održavanju trake, Pomoć pri kočenju u nuždi, Asistent za duga svjetla, Armatura od alcantare, Crno nebo, Carbon, Kožna RS sjedala, Memorija sjedala, El. podešavanje sjedala, Grijanje sjedala (prednja/zadnja), Masaža sjedala, Grijanje volana, Centralno zaključavanje bez ključa, Keyless go, Električna vrata prtljažnika, Otvaranje prtljažnika nogom, El. sklapanje retrovizora, DAB, Ambijentalna rasvjeta, LED logo projektor u vratima, Zavjese na prozorima, Sustav za kontrolu tlaka u gumama, Servotronic, Rezervni kotač, 2 ključa`,
-  },
-  "vw-golf-8-gti-dsg-2020": {
-    brand: "VW",
-    model: "Golf 8 GTI DSG",
-    year: 2020,
-    mileage: 90000,
-    fuelType: "Benzin",
-    transmission: "Automatski DSG",
-    power: "180 kW",
-    engine: "Benzin",
-    registration: "04/2027",
-    driveType: "Prednji",
-    status: "Rabljeno",
-    bodyType: "Hatchback",
-    price: 24990,
-    priceDate: "26.11.2026.",
-    images: [golfGti_1, golfGti_2, golfGti_3, golfGti_4, golfGti_5, golfGti_6, golfGti_7, golfGti_8, golfGti_9, golfGti_10, golfGti_11, golfGti_12, golfGti_13, golfGti_14, golfGti_15, golfGti_16, golfGti_17, golfGti_18, golfGti_19, golfGti_20, golfGti_21, golfGti_22, golfGti_23, golfGti_24, golfGti_25, golfGti_26, golfGti_27, golfGti_28, golfGti_29],
-    description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
-
-VW GOLF 8 GTI: Redovno održavan, zadnji servis napravljen na 82.000km, posjeduje servisnu knjigu, nove gume DOT 24/25, bez apsolutno ikakvih dodatnih ulaganja, moguća provjera bilo gdje po želji kupca.
-
-Dodatna oprema:
-Kings red metalik boja, Sport&Sound, Tonirana stakla, Crvene kočione čeljusti, IQ Matrix svjetla, Osvjetljena lajsna između prednjih svjetala, Maglenke, Putujući žmigavci, Head/up, Automatsko sklapanje retrovizora, Digital Cockpit Pro, Prednji i stražnji parking senzori, Grijanje volana, Adaptive tempomat, Mrtvi kut, Modovi vožnje, Upozorenje na pospanost, Pomoć pri održavanju trake, Pomoć pri kočenju u nuždi, Asistent za duga svjetla, Ambient light, GTI karirana sjedala, Grijanje sjedala (prednja), Trozonska automatska klima, Centralno zaključavanje bez ključa, Bežično punjenje mobitela, Navigacijski sustav “Discover Pro”, Wireless za Apple CarPlay, USB priključak (Type C), Aluminijske papučice, Paket “Travel Assist Plus”, LED logo projektor u vratima, 2 seta podnih prostirki (ljeto/zima), 2 ključa
-
-POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
-  },
   "skoda-octavia-combi-first-edition-2020": {
     brand: "Škoda",
     model: "Octavia Combi 2.0TDI First Edition",
@@ -1027,7 +875,7 @@ POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "Karavan",
-    price: 19790,
+    price: 19490,
     images: [octaviaFirst132_1, octaviaFirst132_2, octaviaFirst132_3, octaviaFirst132_4, octaviaFirst132_5, octaviaFirst132_6, octaviaFirst132_7, octaviaFirst132_8, octaviaFirst132_9, octaviaFirst132_10, octaviaFirst132_11, octaviaFirst132_12, octaviaFirst132_13, octaviaFirst132_14, octaviaFirst132_15, octaviaFirst132_16, octaviaFirst132_17, octaviaFirst132_18, octaviaFirst132_19, octaviaFirst132_20, octaviaFirst132_21, octaviaFirst132_22, octaviaFirst132_23, octaviaFirst132_24, octaviaFirst132_25, octaviaFirst132_26, octaviaFirst132_27],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
 
@@ -1098,7 +946,7 @@ Style paket opreme, R-line felge 18', Ergo activ sjedala, Memorija sjedala, Masa
     driveType: "4x4",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 25490,
+    price: 25290,
     priceDate: "02.10.2026.",
     images: [troc4m_1, troc4m_2, troc4m_3, troc4m_4, troc4m_5, troc4m_6, troc4m_7, troc4m_8, troc4m_9, troc4m_10, troc4m_11, troc4m_12, troc4m_13, troc4m_15, troc4m_16, troc4m_17, troc4m_18, troc4m_19, troc4m_20, troc4m_21, troc4m_22, troc4m_23, troc4m_24, troc4m_25, troc4m_26, troc4m_27, troc4m_28, troc4m_29, troc4m_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1123,7 +971,7 @@ R-LINE paket opreme, Sportska R-line sjedala, Metalik boja, IQ light, LED straž
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 24990,
+    price: 24290,
     priceDate: "02.10.2026.",
     images: [trocRl_1, trocRl_2, trocRl_3, trocRl_4, trocRl_5, trocRl_6, trocRl_7, trocRl_8, trocRl_9, trocRl_10, trocRl_11, trocRl_12, trocRl_13, trocRl_14, trocRl_15, trocRl_16, trocRl_17, trocRl_18, trocRl_19, trocRl_20, trocRl_21, trocRl_22, trocRl_23, trocRl_24, trocRl_25, trocRl_26, trocRl_27, trocRl_28, trocRl_29],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1148,7 +996,7 @@ R-LINE paket opreme, Sportska sjedala, Masaža vozačevog sjedala, Beats audio o
     driveType: "AWD",
     status: "Rabljeno",
     bodyType: "Hatchback",
-    price: 35490,
+    price: 34490,
     priceDate: "15.11.2026.",
     images: [audiS3_1, audiS3_2, audiS3_3, audiS3_4, audiS3_5, audiS3_6, audiS3_7, audiS3_8, audiS3_9, audiS3_10, audiS3_11, audiS3_12, audiS3_13, audiS3_14, audiS3_15, audiS3_16, audiS3_17, audiS3_18, audiS3_19, audiS3_20, audiS3_21, audiS3_22, audiS3_23, audiS3_24, audiS3_25, audiS3_26],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
