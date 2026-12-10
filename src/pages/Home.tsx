@@ -7,12 +7,8 @@ import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
 
 // Car first images
-import bmw840i_1 from "@/assets/cars/bmw-840i-xdrive-individual/1.jpg";
 import bmw520d_1 from "@/assets/cars/bmw-520d-m-sport-pro-2024/1.jpg";
 import audiS3_1 from "@/assets/cars/audi-s3-sportback-2021/1.jpg";
-import golf8Style_1 from "@/assets/cars/vw-golf-8-style-2025/1.jpg";
-import troc4m_1 from "@/assets/cars/vw-t-roc-4motion-rline/1.jpg";
-import trocRl_1 from "@/assets/cars/vw-t-roc-rline-114k/1.jpg";
 import peugeot3008_1 from "@/assets/cars/peugeot-3008-gt-line-2023/1.jpg";
 import peugeot3008Black_1 from "@/assets/cars/peugeot-3008-gt-line-black-2024/1.jpg";
 import peugeot3008Perla_1 from "@/assets/cars/peugeot-3008-gt-line-perla-bijela-2023/1.jpg";
@@ -31,12 +27,8 @@ import peugeotLogo from "@/assets/brands/peugeot-new.png";
 import renaultLogo from "@/assets/brands/renault-new.png";
 
 const featuredCars = [
-  { id: 30, slug: "bmw-840i-xdrive-individual", image: bmw840i_1, brand: "BMW", model: "840i xDrive Individual M-Sport", year: 2022, mileage: 108900, fuelType: "Benzin", price: 65990, brandLogo: bmwLogo },
   { id: 47, slug: "bmw-520d-m-sport-pro-2024", image: bmw520d_1, brand: "BMW", model: "520d M-Sport Pro", year: 2024, mileage: 13200, fuelType: "Dizel", price: 59990, priceDate: "15.11.2026.", brandLogo: bmwLogo },
   { id: 48, slug: "audi-s3-sportback-2-0-tfsi-quattro", image: audiS3_1, brand: "Audi", model: "S3 Sportback 2.0 TFSI quattro", year: 2021, mileage: 105900, fuelType: "Benzin", price: 34490, priceDate: "15.11.2026.", brandLogo: audiLogo },
-  { id: 42, slug: "vw-golf-8-2-0tdi-dsg-style", image: golf8Style_1, brand: "VW", model: "Golf 8 2.0 TDI DSG Style Redizajn", year: 2025, mileage: 25400, fuelType: "Dizel", price: 29290, priceDate: "02.10.2026.", brandLogo: volkswagenLogo },
-  { id: 43, slug: "vw-t-roc-2-0tdi-4motion-dsg-r-line", image: troc4m_1, brand: "VW", model: "T-Roc 2.0 TDI 4Motion DSG R-Line", year: 2022, mileage: 104350, fuelType: "Dizel", price: 25290, priceDate: "02.10.2026.", brandLogo: volkswagenLogo },
-  { id: 44, slug: "vw-t-roc-2-0tdi-dsg-r-line", image: trocRl_1, brand: "VW", model: "T-Roc 2.0 TDI DSG R-Line", year: 2022, mileage: 114000, fuelType: "Dizel", price: 24290, priceDate: "02.10.2026.", brandLogo: volkswagenLogo },
   { id: 52, slug: "peugeot-3008-1-5-bluehdi-eat8-gt-line", image: peugeot3008_1, brand: "Peugeot", model: "3008 1.5 BlueHDi EAT8 GT Line Panorama", year: 2023, mileage: 39000, fuelType: "Dizel", price: 22990, priceDate: "30.11.2026.", brandLogo: peugeotLogo },
   { id: 53, slug: "peugeot-3008-1-5-bluehdi-eat8-gt-line-black-paket-2024", image: peugeot3008Black_1, brand: "Peugeot", model: "3008 1.5 BlueHDi EAT8 GT Line Black Paket", year: 2024, mileage: 39350, fuelType: "Dizel", price: 22990, priceDate: "06.12.2026.", brandLogo: peugeotLogo },
   { id: 54, slug: "peugeot-3008-1-5-bluehdi-eat8-gt-line-perla-bijela-2023", image: peugeot3008Perla_1, brand: "Peugeot", model: "3008 1.5 BlueHDi EAT8 GT Line Perla bijela", year: 2023, mileage: 32100, fuelType: "Dizel", price: 22990, priceDate: "06.12.2026.", brandLogo: peugeotLogo },
