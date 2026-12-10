@@ -14,3 +14,6 @@
 - [x] Povezati po 30 fotografija za Black Paket i Perla bijela.
 - [x] Provjeriti galerije i objaviti jedan novi cjenik 062 sa 17 vozila.
 - [x] Objaviti stranicu i provjeriti javnu verziju obiju galerija.
+# Peugeot na naslovnici
+- [x] Dodati sva 4 Peugeota (2008 i 3008) na naslovnicu uz 6 dosadašnjih vozila.
+- [x] Ažurirati test naslovnice i provjeriti prikaz na stranici.
