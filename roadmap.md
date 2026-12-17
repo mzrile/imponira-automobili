@@ -20,3 +20,5 @@
 # Redovne cijene 17.12.2026.
 - [x] Uskladiti Golf 8 (28.490 €), T-Roc 4Motion (24.490 €), BMW X5 (22.990 €) i Audi A5 (18.990 €) u ponudi, detaljima i cjeniku.
 - [x] Provjeriti testove, prikaz i funkciju cjenika; ne generirati novu arhivsku verziju.
+# Priprema objave 17.12.2026.
+- [x] Provjeriti testove i izgradnju stranice te objaviti jedan konačni cjenik 074 sa 17 vozila.
