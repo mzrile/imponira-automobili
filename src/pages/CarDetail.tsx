@@ -983,7 +983,7 @@ POTENCIJALNOM KUPCU ŠALJEMO DETALJAN POPIS OPREME I BROJ ŠASIJE`,
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "Hatchback",
-    price: 29290,
+    price: 28490,
     priceDate: "02.10.2026.",
     images: [golf8Style_1, golf8Style_2, golf8Style_3, golf8Style_4, golf8Style_5, golf8Style_6, golf8Style_7, golf8Style_8, golf8Style_9, golf8Style_10, golf8Style_11, golf8Style_12, golf8Style_13, golf8Style_14, golf8Style_15, golf8Style_16, golf8Style_17, golf8Style_18, golf8Style_19, golf8Style_20, golf8Style_21, golf8Style_22, golf8Style_23, golf8Style_27, golf8Style_28, golf8Style_29, golf8Style_30, golf8Style_31, golf8Style_32, golf8Style_33],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1006,7 +1006,7 @@ Style paket opreme, R-line felge 18', Ergo activ sjedala, Memorija sjedala, Masa
     driveType: "4x4",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 25290,
+    price: 24490,
     priceDate: "02.10.2026.",
     images: [troc4m_1, troc4m_2, troc4m_3, troc4m_4, troc4m_5, troc4m_6, troc4m_7, troc4m_8, troc4m_9, troc4m_10, troc4m_11, troc4m_12, troc4m_13, troc4m_15, troc4m_16, troc4m_17, troc4m_18, troc4m_19, troc4m_20, troc4m_21, troc4m_22, troc4m_23, troc4m_24, troc4m_25, troc4m_26, troc4m_27, troc4m_28, troc4m_29, troc4m_30],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1079,7 +1079,7 @@ Crna metalik boja, Black paket, S line sportska sjedala, El. podesivo vozačevo 
     driveType: "Prednji",
     status: "Rabljeno",
     bodyType: "Coupe",
-    price: 19290,
+    price: 18990,
     priceDate: "02.10.2026.",
     images: [audiA5_40_1, audiA5_40_2, audiA5_40_3, audiA5_40_4, audiA5_40_5, audiA5_40_6, audiA5_40_7, audiA5_40_8, audiA5_40_9, audiA5_40_10, audiA5_40_11, audiA5_40_12, audiA5_40_13, audiA5_40_14, audiA5_40_15, audiA5_40_16, audiA5_40_17, audiA5_40_18, audiA5_40_19, audiA5_40_20],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.
@@ -1102,7 +1102,7 @@ S-line, S-line sjedala, LED svjetla, Virtualni kokpit, Automatska klima, Digital
     driveType: "xDrive",
     status: "Rabljeno",
     bodyType: "SUV",
-    price: 23490,
+    price: 22990,
     priceDate: "08.10.2026.",
     images: [bmwX5_30d_1, bmwX5_30d_2, bmwX5_30d_3, bmwX5_30d_4, bmwX5_30d_5, bmwX5_30d_6, bmwX5_30d_7, bmwX5_30d_8, bmwX5_30d_9, bmwX5_30d_10, bmwX5_30d_11, bmwX5_30d_12, bmwX5_30d_13, bmwX5_30d_14, bmwX5_30d_15, bmwX5_30d_16, bmwX5_30d_17, bmwX5_30d_18, bmwX5_30d_19, bmwX5_30d_20, bmwX5_30d_21, bmwX5_30d_22],
     description: `Vozilo je moguće pregledati uz prethodno dogovoreni sastanak, odnosno telefonsku najavu na kontakt broj naveden u oglasu.

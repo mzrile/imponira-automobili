@@ -17,3 +17,6 @@
 # Peugeot na naslovnici
 - [x] Dodati sva 4 Peugeota (2008 i 3008) na naslovnicu uz 6 dosadašnjih vozila.
 - [x] Ažurirati test naslovnice i provjeriti prikaz na stranici.
+# Redovne cijene 17.12.2026.
+- [x] Uskladiti Golf 8 (28.490 €), T-Roc 4Motion (24.490 €), BMW X5 (22.990 €) i Audi A5 (18.990 €) u ponudi, detaljima i cjeniku.
+- [x] Provjeriti testove, prikaz i funkciju cjenika; ne generirati novu arhivsku verziju.
